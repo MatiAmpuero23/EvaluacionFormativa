@@ -5,7 +5,7 @@ import BannerPrincipal from './components/banner';
 import InformacionPrincipal from './components/Informacion';
 function App() {
   return (
-    <div className="App">
+    <div className="App bg-dark text-white">
       <NavbarPrinicipal/>
       <BannerPrincipal/>
       <br/>
